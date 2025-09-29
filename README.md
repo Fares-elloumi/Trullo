@@ -84,9 +84,11 @@ npm install
 
 ### 3. Skapa .env-fil 
 Kopiera `.env.example` och fyll i dina egna värden:
+```
 MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority
 PORT=3000
 BCRYPT_SALT_ROUNDS=10
+```
 
 ### 4. Starta servern
 För utveckling med live reload:
